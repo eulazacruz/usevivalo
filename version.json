@@ -1,7 +1,7 @@
 {
-  "code": 72,
+  "code": 73,
   "min": 70,
-  "version": "7.2.0",
-  "notes": "Novo: check-in de humor e tarefas obrigatórias que tocam como alarme, prova com foto e aprovação do par, e escolha do som do alarme.",
+  "version": "7.3.0",
+  "notes": "Notificações centralizadas, layout revisado e novo: importar gastos do Google Keep.",
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
