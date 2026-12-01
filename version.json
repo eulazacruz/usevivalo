@@ -1,7 +1,7 @@
 {
-  "code": 77,
+  "code": 78,
   "min": 70,
-  "version": "7.5.1",
-  "notes": "Correção: instalação liberada pelo Play Protect. Inclui jogos a dois, mini player, IPTV com a sua lista e Câmera Pro com LUTs.",
+  "version": "7.5.2",
+  "notes": "Câmera: troca de lente por zoom (0,5× / 1× / 2×…), vertical ou horizontal e imagem na posição certa. Ludo com peças no lugar e dominó em formato de mesa.",
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
