@@ -1,7 +1,7 @@
 {
-  "code": 75,
+  "code": 76,
   "min": 70,
-  "version": "7.4.1",
-  "notes": "Leitor: efeito de folhear página, tela cheia sem bordas e PDF preenchendo a tela.",
+  "version": "7.5.0",
+  "notes": "Jogos a dois (ludo, dominó e xadrez online, contra o computador ou no mesmo celular), mini player para qualquer app de música, player IPTV com a sua lista e Câmera Pro com controles manuais e LUTs.",
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
