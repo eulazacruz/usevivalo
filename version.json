@@ -1,7 +1,7 @@
 {
-  "code": 74,
+  "code": 75,
   "min": 70,
-  "version": "7.4.0",
-  "notes": "Novo: leitor de livros com capas, botões de volume, ouvir, páginas automáticas, modo frase, leitura dinâmica e cartões de citação.",
+  "version": "7.4.1",
+  "notes": "Leitor: efeito de folhear página, tela cheia sem bordas e PDF preenchendo a tela.",
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
