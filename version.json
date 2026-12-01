@@ -1,7 +1,7 @@
 {
-  "code": 73,
+  "code": 74,
   "min": 70,
-  "version": "7.3.0",
-  "notes": "Notificações centralizadas, layout revisado e novo: importar gastos do Google Keep.",
+  "version": "7.4.0",
+  "notes": "Novo: leitor de livros com capas, botões de volume, ouvir, páginas automáticas, modo frase, leitura dinâmica e cartões de citação.",
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
