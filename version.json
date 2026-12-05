@@ -1,11 +1,11 @@
 {
-  "code": 80,
+  "code": 81,
   "min": 70,
-  "version": "7.7.0",
+  "version": "7.8.0",
   "notes": [
-    "Novo: Crescer — comunicação, psicologia, coach sem internet, pausa, reparo e combinados",
-    "Mapas do amor, simulador de conversas e autoconhecimento",
-    "Finanças › Planejar: dívidas, cartões, orçamento, caixinhas, divisão justa e previsão"
+    "Mesa de estudo bíblico: tela dividida para tablet e celular",
+    "Panorama dos 66 livros, notas de estudo, temas, personagens, linha do tempo e quiz",
+    "Caderno com caneta (pressão, marca-texto, só caneta) e pregação com modo púlpito"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
