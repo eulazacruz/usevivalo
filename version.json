@@ -1,7 +1,11 @@
 {
-  "code": 78,
+  "code": 79,
   "min": 70,
-  "version": "7.5.2",
-  "notes": "Câmera: troca de lente por zoom (0,5× / 1× / 2×…), vertical ou horizontal e imagem na posição certa. Ludo com peças no lugar e dominó em formato de mesa.",
+  "version": "7.6.0",
+  "notes": [
+    "Status, humor e bateria agora viram todo dia no horário que vocês escolherem",
+    "Finanças por mês, com contas fixas e contas a pagar",
+    "Atualizações baixadas e instaladas por dentro do app"
+  ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
