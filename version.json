@@ -1,11 +1,11 @@
 {
-  "code": 79,
+  "code": 80,
   "min": 70,
-  "version": "7.6.0",
+  "version": "7.7.0",
   "notes": [
-    "Status, humor e bateria agora viram todo dia no horário que vocês escolherem",
-    "Finanças por mês, com contas fixas e contas a pagar",
-    "Atualizações baixadas e instaladas por dentro do app"
+    "Novo: Crescer — comunicação, psicologia, coach sem internet, pausa, reparo e combinados",
+    "Mapas do amor, simulador de conversas e autoconhecimento",
+    "Finanças › Planejar: dívidas, cartões, orçamento, caixinhas, divisão justa e previsão"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
