@@ -1,11 +1,15 @@
 {
-  "code": 81,
+  "code": 82,
   "min": 70,
-  "version": "7.8.0",
+  "version": "7.9.0",
   "notes": [
-    "Mesa de estudo bíblico: tela dividida para tablet e celular",
-    "Panorama dos 66 livros, notas de estudo, temas, personagens, linha do tempo e quiz",
-    "Caderno com caneta (pressão, marca-texto, só caneta) e pregação com modo púlpito"
+    "Crescer › Voz: conversa difícil falada, oratória e apresentação pessoal",
+    "Crescer › Rede: mapa de contatos com lembretes de follow-up e roteiros",
+    "Crescer › Vida e Trabalho: roda da vida, valores, revisões, PDI, 1:1, OKRs",
+    "Casal: encontro semanal, check-in de 5 min, 36 perguntas, visão do casal",
+    "Finanças: importar extrato, assinaturas, empréstimos, dízimo, calculadoras e relatório do ano",
+    "Jogos: damas, termo, forca, sudoku e batalha naval",
+    "Mesa de estudo: palavras no grego e hebraico original e +24 capítulos comentados"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
