@@ -1,15 +1,12 @@
 {
-  "code": 82,
+  "code": 83,
   "min": 70,
-  "version": "7.9.0",
+  "version": "7.10.0",
   "notes": [
-    "Crescer › Voz: conversa difícil falada, oratória e apresentação pessoal",
-    "Crescer › Rede: mapa de contatos com lembretes de follow-up e roteiros",
-    "Crescer › Vida e Trabalho: roda da vida, valores, revisões, PDI, 1:1, OKRs",
-    "Casal: encontro semanal, check-in de 5 min, 36 perguntas, visão do casal",
-    "Finanças: importar extrato, assinaturas, empréstimos, dízimo, calculadoras e relatório do ano",
-    "Jogos: damas, termo, forca, sudoku e batalha naval",
-    "Mesa de estudo: palavras no grego e hebraico original e +24 capítulos comentados"
+    "Seu dia: tudo o que você registra diariamente num lugar só, abre sozinho e cobra só o que falta",
+    "Detox digital: bloqueie apps por dia e horário; para liberar, espere, feche o dia, leia a Bíblia ou peça ao par",
+    "Mesa de estudo estilo MySword: comentários, interlinear grego/hebraico, léxico Strong, referências cruzadas e dicionários",
+    "Biblioteca: baixe tudo para estudar offline e importe módulos MySword, MyBible e e-Sword"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
