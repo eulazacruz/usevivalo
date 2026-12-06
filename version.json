@@ -1,12 +1,14 @@
 {
-  "code": 84,
+  "code": 85,
   "min": 70,
-  "version": "7.11.0",
+  "version": "7.12.0",
   "notes": [
-    "Novo jogo: Terra Morta — sobrevivência zumbi para jogar a dois, ao mesmo tempo",
-    "Cidade enorme com casas, mercado, delegacia, hospital, fazendas, rio e posto militar",
-    "Crie seu sobrevivente: aparência, profissão e traços",
-    "Saque, barricadas, ferimentos, fome, sede, sono, dia e noite, lanterna e armas"
+    "Terra Morta agora é 3D, com visão isométrica de lado",
+    "Personagens realistas e animados: andar, correr, mirar, atacar e morrer",
+    "Zumbis de verdade: pálidos, ensanguentados, com roupas rasgadas, rastejando e correndo",
+    "Cidade com prédios altos no centro, casas com paredes que somem quando você entra, carros e árvores",
+    "Noite escura com lanterna e sombras; novas armas: fuzil, submetralhadora e cano serrado",
+    "Escolha roupa (camiseta, manga longa, regata, jaqueta, bermuda) e calçado"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
