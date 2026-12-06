@@ -1,14 +1,13 @@
 {
-  "code": 85,
+  "code": 86,
   "min": 70,
-  "version": "7.12.0",
+  "version": "7.13.0",
   "notes": [
-    "Terra Morta agora é 3D, com visão isométrica de lado",
-    "Personagens realistas e animados: andar, correr, mirar, atacar e morrer",
-    "Zumbis de verdade: pálidos, ensanguentados, com roupas rasgadas, rastejando e correndo",
-    "Cidade com prédios altos no centro, casas com paredes que somem quando você entra, carros e árvores",
-    "Noite escura com lanterna e sombras; novas armas: fuzil, submetralhadora e cano serrado",
-    "Escolha roupa (camiseta, manga longa, regata, jaqueta, bermuda) e calçado"
+    "Terra Morta abre deitado (modo paisagem) e em tela cheia",
+    "Mochila, criação, saúde e mapa abrem em janelas pequenas, com o jogo aparecendo ao lado",
+    "Nova barra rápida embaixo: troque de arma ou ligue a lanterna com um toque",
+    "Animações mais suaves: zumbis e seu par sem travadas ao andar e virar",
+    "Itens em grade com ícones; ao revistar algo, o conteúdo aparece lado a lado com a sua mochila"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
