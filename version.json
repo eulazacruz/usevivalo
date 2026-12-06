@@ -1,12 +1,12 @@
 {
-  "code": 83,
+  "code": 84,
   "min": 70,
-  "version": "7.10.0",
+  "version": "7.11.0",
   "notes": [
-    "Seu dia: tudo o que você registra diariamente num lugar só, abre sozinho e cobra só o que falta",
-    "Detox digital: bloqueie apps por dia e horário; para liberar, espere, feche o dia, leia a Bíblia ou peça ao par",
-    "Mesa de estudo estilo MySword: comentários, interlinear grego/hebraico, léxico Strong, referências cruzadas e dicionários",
-    "Biblioteca: baixe tudo para estudar offline e importe módulos MySword, MyBible e e-Sword"
+    "Novo jogo: Terra Morta — sobrevivência zumbi para jogar a dois, ao mesmo tempo",
+    "Cidade enorme com casas, mercado, delegacia, hospital, fazendas, rio e posto militar",
+    "Crie seu sobrevivente: aparência, profissão e traços",
+    "Saque, barricadas, ferimentos, fome, sede, sono, dia e noite, lanterna e armas"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
