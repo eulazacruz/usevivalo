@@ -1,12 +1,11 @@
 {
-  "code": 90,
+  "code": 91,
   "min": 70,
-  "version": "7.17.0",
+  "version": "7.18.0",
   "notes": [
-    "Terra Morta: carros e móveis realistas nas casas e ruas",
-    "Tiros, gemidos, gritos e mordidas de zumbi gravados de verdade",
-    "Ambiente com vento, corvos e cachorros ao longe",
-    "Alarmes de carro disparam e atraem zumbis"
+    "Terra Morta: portas sempre com passagem livre (nada de parede ou móvel bloqueando)",
+    "Lanterna empunhada à frente, iluminando para onde você olha",
+    "Inventário com ícones 3D dos itens no lugar dos emojis"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
