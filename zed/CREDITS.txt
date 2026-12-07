@@ -9,3 +9,6 @@ Terra Morta 3D assets
 - Tiros: Michel Baradari e Mike Koenig (CC BY 3.0) + OpenGameArt (CC0)
 - Gemidos de zumbi: "Zombie Groan" (OpenGameArt, CC BY 3.0); rosnados, gritos, vento e corvos: Mixkit License
 - Cachorro latindo e alarme de carro: SoundBible (CC BY 3.0)
+- Musicas "Windswept", "I Can Feel it Coming" e "The Dread": Kevin MacLeod (incompetech.com), CC BY 4.0
+- Onibus "3D Bus": ajanhallinta (OpenGameArt), CC0
+- Madeira quebrando: Pompei2 (CC0); passos: qubodup (CC0) e avas_ter (CC BY 3.0); porta rangendo: HaelDB (CC BY 3.0) e Mixkit
