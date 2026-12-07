@@ -1,11 +1,12 @@
 {
-  "code": 88,
+  "code": 89,
   "min": 70,
-  "version": "7.15.0",
+  "version": "7.16.0",
   "notes": [
-    "Lanterna agora ilumina perto de você e clareia o cômodo inteiro dentro das casas",
-    "Armas brancas firmes na mão fechada, sempre na posição certa; golpe com arco de cima para baixo",
-    "Lanterna na mão aponta para a frente"
+    "Terra Morta: 9 prédios abandonados realistas na cidade nova (fábrica, colégio, armazém, conjunto residencial, posto, lanchonete, loja e barracos)",
+    "Zumbis com animações realistas: andar arrastado, correr, 3 ataques, grito ao te ver, reação ao golpe e morte",
+    "Sons gravados: passos que mudam com o chão (grama, concreto, madeira, carpete), portas, vidro, madeira e golpes",
+    "Para ver a cidade nova, use Recomeçar no mundo"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
