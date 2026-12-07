@@ -1,14 +1,11 @@
 {
-  "code": 87,
+  "code": 88,
   "min": 70,
-  "version": "7.14.0",
+  "version": "7.15.0",
   "notes": [
-    "Terra Morta ganhou uma história em 7 capítulos: a voz no rádio, a igreja, os Lobos, a noite da horda e uma escolha final",
-    "Encontre sobreviventes: converse, ganhe a confiança deles e chame para o seu grupo",
-    "Seu grupo te segue, luta junto e pode ficar de guarda; você dá armas, munição e comida",
-    "Inimigos armados: os Lobos na delegacia e saqueadores que aparecem depois do 4º dia",
-    "Construa: muros de tábua, portão, estacas, baú, cama, coletor de chuva e horta",
-    "Botões funcionam com o dedo no joystick; empurre o joystick até a borda para correr"
+    "Lanterna agora ilumina perto de você e clareia o cômodo inteiro dentro das casas",
+    "Armas brancas firmes na mão fechada, sempre na posição certa; golpe com arco de cima para baixo",
+    "Lanterna na mão aponta para a frente"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
