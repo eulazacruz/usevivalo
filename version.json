@@ -1,11 +1,11 @@
 {
-  "code": 98,
+  "code": 99,
   "min": 70,
-  "version": "7.25.0",
+  "version": "7.26.0",
   "notes": [
-    "Terra Morta: personagens realistas para você escolher (e nos sobreviventes e zumbis)",
-    "Barraco, casa lacrada, lanchonete e loja agora têm entrada e coisas para vasculhar",
-    "Portas de madeira e visão mais limpa perto dos móveis"
+    "O app agora gira e ocupa a tela inteira em tablets e com o celular deitado",
+    "Em tela larga: barra de abas na lateral e Início em duas colunas",
+    "Bíblia em duas colunas, como um livro aberto, na horizontal"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
