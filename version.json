@@ -1,10 +1,10 @@
 {
-  "code": 100,
+  "code": 101,
   "min": 70,
-  "version": "7.26.1",
+  "version": "7.26.2",
   "notes": [
-    "Corrigido o espaço preto no topo depois de girar a tela",
-    "Player de música e botão + no canto quando a tela está deitada"
+    "Tela deitada: Início em duas colunas alinhadas, sem cartões encavalados",
+    "Player de música compacto no canto, sem cobrir o conteúdo"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
