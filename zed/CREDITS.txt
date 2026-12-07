@@ -1,3 +1,5 @@
-Terra Morta 3D assets (CC0 / dominio publico)
-- Quaternius: Universal Base Characters, Animated Human/Woman/Zombie, Downtown City MegaKit, Textured Stylized Trees, Ultimate Gun Pack (quaternius.com)
-Convertidos e otimizados para o Vivalo.
+Terra Morta 3D assets
+- Quaternius: Universal Base Characters, Animated Human/Woman/Zombie, Downtown City MegaKit, Textured Stylized Trees, Ultimate Gun Pack (CC0)
+- Animacoes do zumbi (estilo Mixamo) via OpenGameArt (CC0)
+- Predios abandonados: vinish.dev (https://vinish.dev/free-3d-models/abandoned-buildings), CC BY 4.0
+- Sons: Kenney Impact Sounds e RPG Audio (CC0)
