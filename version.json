@@ -1,12 +1,11 @@
 {
-  "code": 96,
+  "code": 97,
   "min": 70,
-  "version": "7.23.0",
+  "version": "7.24.0",
   "notes": [
-    "Terra Morta: tutorial, clima (chuva, neblina, tempestade) e frio",
-    "Carros dirigíveis, cerco noturno à base e missões dos sobreviventes",
-    "Zumbis variados, equipamento visível e móveis internos novos",
-    "Combate com impacto, música adaptativa e sons novos"
+    "Terra Morta: armas realistas (pistola, espingarda, rifle, faca, taco com pregos, machado)",
+    "Carros novos: viaturas perto da delegacia, ambulâncias perto do hospital, picapes e carros destruídos",
+    "Nova zumbi realista e o sobrevivente Alan entre os NPCs"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
