@@ -1,12 +1,12 @@
 {
-  "code": 89,
+  "code": 90,
   "min": 70,
-  "version": "7.16.0",
+  "version": "7.17.0",
   "notes": [
-    "Terra Morta: 9 prédios abandonados realistas na cidade nova (fábrica, colégio, armazém, conjunto residencial, posto, lanchonete, loja e barracos)",
-    "Zumbis com animações realistas: andar arrastado, correr, 3 ataques, grito ao te ver, reação ao golpe e morte",
-    "Sons gravados: passos que mudam com o chão (grama, concreto, madeira, carpete), portas, vidro, madeira e golpes",
-    "Para ver a cidade nova, use Recomeçar no mundo"
+    "Terra Morta: carros e móveis realistas nas casas e ruas",
+    "Tiros, gemidos, gritos e mordidas de zumbi gravados de verdade",
+    "Ambiente com vento, corvos e cachorros ao longe",
+    "Alarmes de carro disparam e atraem zumbis"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
