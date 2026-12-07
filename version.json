@@ -1,11 +1,10 @@
 {
-  "code": 99,
+  "code": 100,
   "min": 70,
-  "version": "7.26.0",
+  "version": "7.26.1",
   "notes": [
-    "O app agora gira e ocupa a tela inteira em tablets e com o celular deitado",
-    "Em tela larga: barra de abas na lateral e Início em duas colunas",
-    "Bíblia em duas colunas, como um livro aberto, na horizontal"
+    "Corrigido o espaço preto no topo depois de girar a tela",
+    "Player de música e botão + no canto quando a tela está deitada"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
