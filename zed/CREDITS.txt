@@ -3,3 +3,9 @@ Terra Morta 3D assets
 - Animacoes do zumbi (estilo Mixamo) via OpenGameArt (CC0)
 - Predios abandonados: vinish.dev (https://vinish.dev/free-3d-models/abandoned-buildings), CC BY 4.0
 - Sons: Kenney Impact Sounds e RPG Audio (CC0)
+- Carro sedan, cama, mesa, cadeira, estante: OpenGameArt (CC0)
+- Muscle car (FireGTO): Julius, CC BY 3.0
+- Sofa: Snabisch, CC BY 3.0; geladeira e fogao: Justin Nichol, CC BY 3.0
+- Tiros: Michel Baradari e Mike Koenig (CC BY 3.0) + OpenGameArt (CC0)
+- Gemidos de zumbi: "Zombie Groan" (OpenGameArt, CC BY 3.0); rosnados, gritos, vento e corvos: Mixkit License
+- Cachorro latindo e alarme de carro: SoundBible (CC BY 3.0)
