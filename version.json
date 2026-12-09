@@ -1,10 +1,12 @@
 {
-  "code": 101,
+  "code": 102,
   "min": 70,
-  "version": "7.26.2",
+  "version": "7.27.0",
   "notes": [
-    "Tela deitada: Início em duas colunas alinhadas, sem cartões encavalados",
-    "Player de música compacto no canto, sem cobrir o conteúdo"
+    "Novo: Pausa com Deus — 2 vezes por dia um versículo em tela cheia (Fé → Hoje)",
+    "Só libera depois do tempo mínimo de leitura e do \"Li a passagem\"; conta na rotina de fé e na sequência",
+    "Android: aparece até com o celular bloqueado e volta se você sair antes de terminar (precisa da permissão de sobrepor apps)",
+    "Sempre há saída: botão de emergência, pausa durante ligações e liberação automática após 20 min"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
