@@ -1,12 +1,12 @@
 {
-  "code": 102,
+  "code": 103,
   "min": 70,
-  "version": "7.27.0",
+  "version": "7.28.0",
   "notes": [
-    "Novo: Pausa com Deus — 2 vezes por dia um versículo em tela cheia (Fé → Hoje)",
-    "Só libera depois do tempo mínimo de leitura e do \"Li a passagem\"; conta na rotina de fé e na sequência",
-    "Android: aparece até com o celular bloqueado e volta se você sair antes de terminar (precisa da permissão de sobrepor apps)",
-    "Sempre há saída: botão de emergência, pausa durante ligações e liberação automática após 20 min"
+    "Humor: se você já registrou antes do horário, o alerta não aparece mais",
+    "Barra de baixo com gesto: arraste o dedo e a bolha de vidro acompanha até a aba",
+    "Novo: Caminho de conquistas — 8 mundos, 40 fases, medalhas e ranking do casal",
+    "Nova pilha de widgets (humor, conquistas, agenda e finanças) no Início e na tela inicial do Android"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
