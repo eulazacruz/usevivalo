@@ -1,8 +1,9 @@
 {
-  "code": 105,
+  "code": 106,
   "min": 70,
-  "version": "7.30.0",
+  "version": "7.30.1",
   "notes": [
+    "Fotos de perfil agora ficam sempre centralizadas no círculo, sem se mexer",
     "Novo: sincronização completa com o Google Agenda (Ajustes → Sincronizar com o Google Agenda)",
     "Eventos e tarefas com data vão para a agenda \"Vivalo\" no Google de cada um, com notificações no iPhone e no Android",
     "O que for criado, mudado ou apagado nessa agenda pelo Google volta para o app"
