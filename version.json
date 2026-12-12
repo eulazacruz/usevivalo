@@ -1,12 +1,11 @@
 {
-  "code": 104,
+  "code": 105,
   "min": 70,
-  "version": "7.29.0",
+  "version": "7.30.0",
   "notes": [
-    "Novo: Casa Segura (Mais) — números de emergência, 12 guias do que fazer, checklist da casa e combinados do casal",
-    "Dicas de segurança aleatórias na barra de notificações e lembrete depois da troca do gás",
-    "Versículos ao longo do dia na barra de notificações (padrão: 4 por dia, ajuste em Fé → Pausa com Deus)",
-    "Teste rápido de segurança com medalha no caminho de conquistas"
+    "Novo: sincronização completa com o Google Agenda (Ajustes → Sincronizar com o Google Agenda)",
+    "Eventos e tarefas com data vão para a agenda \"Vivalo\" no Google de cada um, com notificações no iPhone e no Android",
+    "O que for criado, mudado ou apagado nessa agenda pelo Google volta para o app"
   ],
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
