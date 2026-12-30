@@ -1,11 +1,7 @@
 {
-  "code": 108,
+  "code": 109,
   "min": 70,
-  "version": "7.31.0",
-  "notes": [
-    "Muito mais fluido: rolagem, toques e trocas de tela sem engasgos, principalmente em tablets e aparelhos mais simples",
-    "Mini player de música e janelas mais leves",
-    "Mesmos recursos e visual de sempre"
-  ],
+  "version": "7.32.0",
+  "notes": "Rebranding: ícones próprios Vivalo no lugar dos emojis — no app, nos widgets e nas notificações.",
   "apk": "https://github.com/eulazacruz/usevivalo/raw/main/Vivalo.apk"
 }
